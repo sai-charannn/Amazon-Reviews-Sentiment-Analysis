@@ -65,7 +65,7 @@ assignment/
 The project includes:
 
 - Distribution of review scores
-- Review volume over time
+- Review volume time
 - Most reviewed products
 - Relationship between review length and ratings
 - Helpfulness ratio analysis
