@@ -75,7 +75,7 @@ The project includes:
 
 1. More than 30,000 reviews received 5-star ratings, showing high overall customer satisfaction.
 
-2. Positive sentiment increased significantly with higher ratings, especially in 5-star reviews.
+2. Positive sentiment increased significantly with higher ratings, especially 5-star reviews.
 
 3. Review activity increased rapidly after 2008, reaching more than 16,000 reviews by 2012.
 
